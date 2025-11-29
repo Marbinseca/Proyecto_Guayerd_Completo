@@ -1,0 +1,112 @@
+table ventas
+	lineageTag: f5fbd46b-0ed3-4a41-862b-1a2a4cdde050
+
+	measure 'Total Ventas' = COUNT(ventas[id_venta])
+		formatString: 0
+		lineageTag: 4f28f21e-bccf-4af9-a5ba-d9ceb33988bc
+
+	measure 'Total Clientes Únicos' = DISTINCTCOUNT(ventas[id_cliente])
+		formatString: 0
+		lineageTag: b1eda6b8-c540-4f78-9c34-d7300f0dbba8
+
+	measure 'Ventas por Mes' = COUNT(ventas[id_venta])
+		formatString: 0
+		lineageTag: d125c603-14f5-4a9a-b3f6-14182aa9ce1e
+
+	measure 'Días con Ventas' = DISTINCTCOUNT(ventas[fecha])
+		formatString: 0
+		lineageTag: 0845619a-1f3c-41bf-8c16-d934a0d91b24
+
+	measure 'Promedio Ventas Diarias' = DIVIDE([Total Ventas], [Días con Ventas])
+		lineageTag: ce39f1c8-6ddd-41ce-83da-fc51ac3dca98
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Ventas Mes Actual' = TOTALMTD([Total Ventas], ventas[fecha])
+		formatString: 0
+		lineageTag: d63a5dc0-e037-4f3f-ac04-f7fb84847825
+
+	measure 'Ventas por Ciudad' = COUNT(ventas[id_venta])
+		formatString: 0
+		lineageTag: a92b6ce0-d3e0-4cb2-82d6-d483c146c832
+
+	measure 'Frecuencia Compra Cliente' = COUNT(ventas[id_venta])
+		formatString: 0
+		lineageTag: 094e0f66-a7e0-4097-a26a-215908b63070
+
+	measure 'Clientes Recurrentes' =
+			CALCULATE(
+			    DISTINCTCOUNT(ventas[id_cliente]),
+			    ventas[id_venta] >= 2
+			)
+		formatString: 0
+		lineageTag: db3c6870-5407-4a03-8282-bee00be50981
+
+	measure 'Ticket Promedio Cliente' = DIVIDE([Total Ingresos], DISTINCTCOUNT(ventas[id_cliente]))
+		lineageTag: 17bb8933-27ee-49ec-95c5-3c3f0c7f114a
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Compras por Cliente Prom' = DIVIDE([Total Ventas], DISTINCTCOUNT(ventas[id_cliente]))
+		lineageTag: 7a986805-128c-4c83-905e-0e3a32d71a6a
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Clientes 1 Compra' =
+			
+			VAR ClientesFrecuencia = SUMMARIZE(ventas, ventas[id_cliente], "Compras", COUNT(ventas[id_venta]))
+			RETURN
+			COUNTROWS(FILTER(ClientesFrecuencia, [Compras] = 1))
+		formatString: 0
+		lineageTag: 1c0c3a4f-c434-4624-868e-49a87fe20d76
+
+	column id_venta
+		dataType: int64
+		formatString: 0
+		lineageTag: 45e0cf17-fffe-4c24-9b77-dad254619cec
+		summarizeBy: none
+		sourceColumn: id_venta
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 69377d90-e8dd-40a9-b1a7-fd7775c4650c
+		summarizeBy: none
+		sourceColumn: fecha
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column id_cliente
+		dataType: int64
+		formatString: 0
+		lineageTag: e6cf89aa-90a1-435b-9b84-2e7e521b3d2e
+		summarizeBy: none
+		sourceColumn: id_cliente
+
+		annotation SummarizationSetBy = Automatic
+
+	column medio_pago
+		dataType: string
+		lineageTag: bc5843cc-257a-4ad5-bf6c-d4a6b3f10d1d
+		summarizeBy: none
+		sourceColumn: medio_pago
+
+		annotation SummarizationSetBy = Automatic
+
+	partition ventas = m
+		mode: import
+		source =
+				let
+				    Origen = MySQL.Database("localhost", "aurelion", [ReturnSingleDatabase=true]),
+				    aurelion_ventas = Origen{[Schema="aurelion",Item="ventas"]}[Data]
+				in
+				    aurelion_ventas
+
+	changedProperty = Name
+
+	annotation PBI_ResultType = Table
+

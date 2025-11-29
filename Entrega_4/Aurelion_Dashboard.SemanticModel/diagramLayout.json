@@ -1,0 +1,96 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 618,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 326.20225510460887,
+            "y": 73.886687578684473
+          },
+          "nodeIndex": "ventas",
+          "nodeLineageTag": "f5fbd46b-0ed3-4a41-862b-1a2a4cdde050",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 5
+        },
+        {
+          "location": {
+            "x": 902.62216291713673,
+            "y": -50
+          },
+          "nodeIndex": "productos",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 1
+        },
+        {
+          "location": {
+            "x": 618.41040181545577,
+            "y": 8.3786977691644324
+          },
+          "nodeIndex": "detalle_ventas",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 2
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": 150.11884566701247
+          },
+          "nodeIndex": "clientes",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 3
+        },
+        {
+          "location": {
+            "x": 446.62216291713685,
+            "y": 291.05942283350623
+          },
+          "nodeIndex": "Calendario",
+          "nodeLineageTag": "e28089ed-497d-4ead-a0ea-d2a2c8cf1572",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 4
+        },
+        {
+          "location": {
+            "x": 1136.6221629171368,
+            "y": 170.52971141675312
+          },
+          "nodeIndex": "Frecuencia Compras",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "Todas las tablas",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "Todas las tablas",
+  "defaultDiagram": "Todas las tablas"
+}

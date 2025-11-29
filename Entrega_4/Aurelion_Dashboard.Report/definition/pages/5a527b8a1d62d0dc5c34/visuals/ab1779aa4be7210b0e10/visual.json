@@ -1,0 +1,90 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "ab1779aa4be7210b0e10",
+  "position": {
+    "x": 276.5625,
+    "y": 481.25,
+    "z": 5000,
+    "height": 239.0625,
+    "width": 579.6875,
+    "tabOrder": 5000
+  },
+  "visual": {
+    "visualType": "donutChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ventas"
+                    }
+                  },
+                  "Property": "medio_pago"
+                }
+              },
+              "queryRef": "ventas.medio_pago",
+              "nativeQueryRef": "medio_pago",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "detalle_ventas"
+                    }
+                  },
+                  "Property": "Ingresos por Medio Pago"
+                }
+              },
+              "queryRef": "detalle_ventas.Ingresos por Medio Pago",
+              "nativeQueryRef": "Ingresos por Medio Pago"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "detalle_ventas"
+                  }
+                },
+                "Property": "Ingresos por Medio Pago"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Medio de Pago'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "dfe90e0e7b7180d9aeaa",
+  "position": {
+    "x": 276.5625,
+    "y": 173.4375,
+    "z": 4000,
+    "height": 271.875,
+    "width": 1003.125,
+    "tabOrder": 4000
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Frecuencia Compras"
+                    }
+                  },
+                  "Property": "Compras"
+                }
+              },
+              "queryRef": "Frecuencia Compras.Compras",
+              "nativeQueryRef": "Compras",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Frecuencia Compras"
+                        }
+                      },
+                      "Property": "id_cliente"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(Frecuencia Compras.id_cliente)",
+              "nativeQueryRef": "Suma de id_cliente"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Aggregation": {
+                "Expression": {
+                  "Column": {
+                    "Expression": {
+                      "SourceRef": {
+                        "Entity": "Frecuencia Compras"
+                      }
+                    },
+                    "Property": "id_cliente"
+                  }
+                },
+                "Function": 0
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Frecuencia de Compras'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,105 @@
+table clientes
+	lineageTag: 76332c1e-0b5d-4732-83d5-d6ea5f51d2f2
+
+	measure 'Clientes por Ciudad' = DISTINCTCOUNT(clientes[id_cliente])
+		formatString: 0
+		lineageTag: 1939529f-2d28-42a0-8731-bf84cb4fdf9d
+
+	measure 'Total Ciudades' = DISTINCTCOUNT(clientes[ciudad])
+		formatString: 0
+		lineageTag: b5b8ea73-361c-4d74-8f48-9afbb77ae299
+
+	measure 'Top Ciudad' =
+			
+			VAR TablaCiudades = SUMMARIZE(clientes, clientes[ciudad], "TotalClientes", [Clientes por Ciudad])
+			VAR MaxClientes = MAXX(TablaCiudades, [TotalClientes])
+			VAR CiudadTop = CALCULATE(MAX(clientes[ciudad]), FILTER(TablaCiudades, [TotalClientes] = MaxClientes))
+			RETURN
+			CiudadTop
+		lineageTag: 5a177733-7963-4531-b9ac-804c971a69e5
+
+	measure 'Distribución Top Ciudad' =
+			
+			VAR TotalClientes = CALCULATE([Clientes por Ciudad], ALL(clientes))
+			VAR ClientesTop = 23  -- Rio Cuarto tiene 23 clientes
+			RETURN
+			DIVIDE(ClientesTop, TotalClientes)
+		lineageTag: 093832d9-4eb4-478d-95ed-712bfae0892e
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Antigüedad Clientes' = DATEDIFF(MIN(clientes[fecha_alta]), TODAY(), DAY)
+		formatString: 0
+		lineageTag: 7c34b757-45a3-4239-ba9b-22c5772a600a
+
+	measure 'Antigüedad Máxima' =
+			
+			VAR FechaMasAntigua = MIN(clientes[fecha_alta])
+			VAR FechaHoy = MAX(ventas[fecha])  -- Usa la última fecha de venta
+			RETURN
+			DATEDIFF(FechaMasAntigua, FechaHoy, DAY)
+		formatString: 0
+		lineageTag: af677315-c516-4de6-a146-2e451f12496b
+
+	column id_cliente
+		dataType: int64
+		formatString: 0
+		lineageTag: 8a6a0089-955f-44f6-a3ef-2f812902288d
+		summarizeBy: none
+		sourceColumn: id_cliente
+
+		annotation SummarizationSetBy = Automatic
+
+	column nombre_cliente
+		dataType: string
+		lineageTag: a9b041c3-4662-4681-903c-ef4de5033376
+		summarizeBy: none
+		sourceColumn: nombre_cliente
+
+		annotation SummarizationSetBy = Automatic
+
+	column email
+		dataType: string
+		lineageTag: 2ec10e77-0886-43fd-be77-181c2a525160
+		summarizeBy: none
+		sourceColumn: email
+
+		annotation SummarizationSetBy = Automatic
+
+	column ciudad
+		dataType: string
+		lineageTag: 51ded368-b706-42af-a1d8-2cd7634b1461
+		summarizeBy: none
+		sourceColumn: ciudad
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_alta
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 09192ed6-492c-4eaf-a996-2b48a9813649
+		summarizeBy: none
+		sourceColumn: fecha_alta
+
+		variation Variación
+			isDefault
+			relationship: 7f9f5a09-375c-4f78-9560-372b3ba0ea80
+			defaultHierarchy: LocalDateTable_ebcf3683-ad93-4814-be51-0ac28a79e539.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition clientes = m
+		mode: import
+		source =
+				let
+				    Origen = MySQL.Database("localhost", "aurelion", [ReturnSingleDatabase=true]),
+				    aurelion_clientes = Origen{[Schema="aurelion",Item="clientes"]}[Data]
+				in
+				    aurelion_clientes
+
+	changedProperty = Name
+
+	annotation PBI_ResultType = Table
+

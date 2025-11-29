@@ -1,0 +1,207 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "d696539037dda0061c0d",
+  "position": {
+    "x": 275.71428571428572,
+    "y": 184.28571428571431,
+    "z": 3000,
+    "height": 535.71428571428578,
+    "width": 541.42857142857144,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "esriVisual",
+    "query": {
+      "queryState": {
+        "Color": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "clientes"
+                    }
+                  },
+                  "Property": "ciudad"
+                }
+              },
+              "queryRef": "clientes.ciudad",
+              "nativeQueryRef": "ciudad"
+            }
+          ]
+        },
+        "Location": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "clientes"
+                    }
+                  },
+                  "Property": "ciudad"
+                }
+              },
+              "queryRef": "clientes.ciudad",
+              "nativeQueryRef": "ciudad"
+            }
+          ]
+        },
+        "Size": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "detalle_ventas"
+                    }
+                  },
+                  "Property": "Total Ingresos"
+                }
+              },
+              "queryRef": "detalle_ventas.Total Ingresos",
+              "nativeQueryRef": "Total Ingresos"
+            }
+          ]
+        },
+        "Tooltips": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "detalle_ventas"
+                    }
+                  },
+                  "Property": "Ingresos por Día"
+                }
+              },
+              "queryRef": "detalle_ventas.Ingresos por Día",
+              "nativeQueryRef": "Ingresos por Día"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "detalle_ventas"
+                    }
+                  },
+                  "Property": "Total Ingresos"
+                }
+              },
+              "queryRef": "detalle_ventas.Total Ingresos",
+              "nativeQueryRef": "Total Ingresos"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "clientes"
+                    }
+                  },
+                  "Property": "Clientes por Ciudad"
+                }
+              },
+              "queryRef": "clientes.Clientes por Ciudad",
+              "nativeQueryRef": "Clientes por Ciudad"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "detalle_ventas"
+                  }
+                },
+                "Property": "Total Ingresos"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "objects": {
+      "featureInfo": [
+        {
+          "properties": {
+            "selectedLayerKeys": {
+              "expr": {
+                "Literal": {
+                  "Value": "''"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "mapObject": [
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"portalUrl\":\"https://www.arcgis.com\",\"version\":\"2.4\",\"isAuthorNamedUser\":false,\"map\":{\"webmap\":{\"is3d\":false,\"itemData\":{\"operationalLayers\":[{\"id\":\"MyLayer\",\"visibility\":true,\"opacity\":1,\"minScale\":0,\"maxScale\":0,\"refreshInterval\":0,\"title\":\"ciudad\",\"objectIdField\":\"objectId\",\"type\":\"DataLayer\",\"layerType\":\"ArcGISFeatureLayer\",\"popupEnabled\":true,\"disablePopup\":false,\"visible\":true,\"geometryType\":\"point\",\"source\":[{\"attributes\":{},\"geometry\":{\"x\":0,\"y\":0,\"type\":\"point\",\"spatialReference\":{\"latestWkid\":3857,\"wkid\":102100}}}],\"spatialReference\":{\"latestWkid\":3857,\"wkid\":102100},\"esriMaps\":{\"isTimeEnabled\":\"false\",\"clusterInfo\":null,\"lastShareInfo\":null},\"timeInfo\":null,\"showLabels\":false,\"featureCollection\":{\"layers\":[{\"popupInfo\":{\"popupElements\":[{\"type\":\"fields\",\"fieldInfos\":[{\"fieldName\":\"clientes_ciudad\",\"isEditable\":true,\"label\":\"ciudad\",\"tooltip\":\"\",\"visible\":true},{\"fieldName\":\"detalle_ventas_Total_20Ingresos\",\"format\":{\"digitSeparator\":true,\"places\":2},\"isEditable\":true,\"label\":\"Total Ingresos\",\"tooltip\":\"\",\"visible\":true},{\"fieldName\":\"detalle_ventas_Ingresos_20por_20D_C3_ADa\",\"format\":{\"digitSeparator\":true,\"places\":2},\"isEditable\":true,\"label\":\"Ingresos por Día\",\"tooltip\":\"\",\"visible\":true},{\"fieldName\":\"clientes_Clientes_20por_20Ciudad\",\"format\":{\"digitSeparator\":true,\"places\":0},\"isEditable\":true,\"label\":\"Clientes por Ciudad\",\"tooltip\":\"\",\"visible\":true},{\"fieldName\":\"ROW_ID\",\"format\":{\"digitSeparator\":true,\"places\":0},\"isEditable\":true,\"label\":\"ROW_ID\",\"tooltip\":\"\",\"visible\":true}]}],\"expressionInfos\":[],\"fieldInfos\":[{\"fieldName\":\"clientes_ciudad\",\"isEditable\":true,\"label\":\"ciudad\",\"tooltip\":\"\",\"visible\":true},{\"fieldName\":\"detalle_ventas_Total_20Ingresos\",\"format\":{\"digitSeparator\":true,\"places\":2},\"isEditable\":true,\"label\":\"Total Ingresos\",\"tooltip\":\"\",\"visible\":true},{\"fieldName\":\"detalle_ventas_Ingresos_20por_20D_C3_ADa\",\"format\":{\"digitSeparator\":true,\"places\":2},\"isEditable\":true,\"label\":\"Ingresos por Día\",\"tooltip\":\"\",\"visible\":true},{\"fieldName\":\"clientes_Clientes_20por_20Ciudad\",\"format\":{\"digitSeparator\":true,\"places\":0},\"isEditable\":true,\"label\":\"Clientes por Ciudad\",\"tooltip\":\"\",\"visible\":true},{\"fieldName\":\"ROW_ID\",\"format\":{\"digitSeparator\":true,\"places\":0},\"isEditable\":true,\"label\":\"ROW_ID\",\"tooltip\":\"\",\"visible\":true}],\"title\":\"\",\"actions\":[]},\"effect\":null,\"layerDefinition\":{\"objectIdField\":\"objectId\",\"fields\":[{\"alias\":\"objectId\",\"editable\":false,\"name\":\"objectId\",\"nullable\":false,\"type\":\"esriFieldTypeOID\"},{\"alias\":\"ciudad\",\"editable\":true,\"length\":-1,\"name\":\"clientes_ciudad\",\"nullable\":true,\"type\":\"esriFieldTypeString\"},{\"alias\":\"Total Ingresos\",\"editable\":true,\"name\":\"detalle_ventas_Total_20Ingresos\",\"nullable\":true,\"type\":\"esriFieldTypeDouble\"},{\"alias\":\"Ingresos por Día\",\"editable\":true,\"name\":\"detalle_ventas_Ingresos_20por_20D_C3_ADa\",\"nullable\":true,\"type\":\"esriFieldTypeDouble\"},{\"alias\":\"Clientes por Ciudad\",\"editable\":true,\"name\":\"clientes_Clientes_20por_20Ciudad\",\"nullable\":true,\"type\":\"esriFieldTypeInteger\"},{\"alias\":\"ROW_ID\",\"editable\":true,\"name\":\"ROW_ID\",\"nullable\":true,\"type\":\"esriFieldTypeInteger\"}],\"geometryType\":\"point\",\"drawingInfo\":{\"renderer\":{\"authoringInfo\":{\"visualVariables\":[{\"theme\":\"high-to-low\",\"type\":\"sizeInfo\"}]},\"type\":\"uniqueValue\",\"visualVariables\":[{\"type\":\"sizeInfo\",\"field\":\"detalle_ventas_Total_20Ingresos\",\"maxDataValue\":792203,\"maxSize\":30,\"minDataValue\":229026,\"minSize\":3,\"valueUnit\":\"unknown\"}],\"field1\":\"clientes_ciudad\",\"legendOptions\":{\"title\":\"ciudad\"},\"defaultLabel\":\"Otro\",\"defaultSymbol\":{\"type\":\"esriSMS\",\"color\":[170,170,170,255],\"angle\":0,\"xoffset\":0,\"yoffset\":0,\"size\":6,\"style\":\"esriSMSCircle\",\"outline\":{\"type\":\"esriSLS\",\"color\":[153,153,153,64],\"width\":0.75,\"style\":\"esriSLSSolid\"}},\"uniqueValueGroups\":[{\"classes\":[{\"description\":\"\",\"label\":\"Alta Gracia\",\"symbol\":{\"type\":\"esriSMS\",\"color\":[237,81,81,178],\"angle\":0,\"xoffset\":0,\"yoffset\":0,\"size\":10,\"style\":\"esriSMSCircle\",\"outline\":{\"type\":\"esriSLS\",\"color\":[255,255,255,204],\"width\":1,\"style\":\"esriSLSSolid\"}},\"values\":[[\"Alta Gracia\"]]},{\"description\":\"\",\"label\":\"Carlos Paz\",\"symbol\":{\"type\":\"esriSMS\",\"color\":[20,158,206,178],\"angle\":0,\"xoffset\":0,\"yoffset\":0,\"size\":10,\"style\":\"esriSMSCircle\",\"outline\":{\"type\":\"esriSLS\",\"color\":[255,255,255,204],\"width\":1,\"style\":\"esriSLSSolid\"}},\"values\":[[\"Carlos Paz\"]]},{\"description\":\"\",\"label\":\"Cordoba\",\"symbol\":{\"type\":\"esriSMS\",\"color\":[167,198,54,178],\"angle\":0,\"xoffset\":0,\"yoffset\":0,\"size\":10,\"style\":\"esriSMSCircle\",\"outline\":{\"type\":\"esriSLS\",\"color\":[255,255,255,204],\"width\":1,\"style\":\"esriSLSSolid\"}},\"values\":[[\"Cordoba\"]]},{\"description\":\"\",\"label\":\"Mendiolaza\",\"symbol\":{\"type\":\"esriSMS\",\"color\":[158,85,156,178],\"angle\":0,\"xoffset\":0,\"yoffset\":0,\"size\":10,\"style\":\"esriSMSCircle\",\"outline\":{\"type\":\"esriSLS\",\"color\":[255,255,255,204],\"width\":1,\"style\":\"esriSLSSolid\"}},\"values\":[[\"Mendiolaza\"]]},{\"description\":\"\",\"label\":\"Rio Cuarto\",\"symbol\":{\"type\":\"esriSMS\",\"color\":[252,146,31,178],\"angle\":0,\"xoffset\":0,\"yoffset\":0,\"size\":10,\"style\":\"esriSMSCircle\",\"outline\":{\"type\":\"esriSLS\",\"color\":[255,255,255,204],\"width\":1,\"style\":\"esriSLSSolid\"}},\"values\":[[\"Rio Cuarto\"]]},{\"description\":\"\",\"label\":\"Villa Maria\",\"symbol\":{\"type\":\"esriSMS\",\"color\":[255,222,62,178],\"angle\":0,\"xoffset\":0,\"yoffset\":0,\"size\":10,\"style\":\"esriSMSCircle\",\"outline\":{\"type\":\"esriSLS\",\"color\":[255,255,255,204],\"width\":1,\"style\":\"esriSLSSolid\"}},\"values\":[[\"Villa Maria\"]]}]}],\"uniqueValueInfos\":[{\"description\":\"\",\"label\":\"Alta Gracia\",\"symbol\":{\"type\":\"esriSMS\",\"color\":[237,81,81,178],\"angle\":0,\"xoffset\":0,\"yoffset\":0,\"size\":10,\"style\":\"esriSMSCircle\",\"outline\":{\"type\":\"esriSLS\",\"color\":[255,255,255,204],\"width\":1,\"style\":\"esriSLSSolid\"}},\"value\":\"Alta Gracia\"},{\"description\":\"\",\"label\":\"Carlos Paz\",\"symbol\":{\"type\":\"esriSMS\",\"color\":[20,158,206,178],\"angle\":0,\"xoffset\":0,\"yoffset\":0,\"size\":10,\"style\":\"esriSMSCircle\",\"outline\":{\"type\":\"esriSLS\",\"color\":[255,255,255,204],\"width\":1,\"style\":\"esriSLSSolid\"}},\"value\":\"Carlos Paz\"},{\"description\":\"\",\"label\":\"Cordoba\",\"symbol\":{\"type\":\"esriSMS\",\"color\":[167,198,54,178],\"angle\":0,\"xoffset\":0,\"yoffset\":0,\"size\":10,\"style\":\"esriSMSCircle\",\"outline\":{\"type\":\"esriSLS\",\"color\":[255,255,255,204],\"width\":1,\"style\":\"esriSLSSolid\"}},\"value\":\"Cordoba\"},{\"description\":\"\",\"label\":\"Mendiolaza\",\"symbol\":{\"type\":\"esriSMS\",\"color\":[158,85,156,178],\"angle\":0,\"xoffset\":0,\"yoffset\":0,\"size\":10,\"style\":\"esriSMSCircle\",\"outline\":{\"type\":\"esriSLS\",\"color\":[255,255,255,204],\"width\":1,\"style\":\"esriSLSSolid\"}},\"value\":\"Mendiolaza\"},{\"description\":\"\",\"label\":\"Rio Cuarto\",\"symbol\":{\"type\":\"esriSMS\",\"color\":[252,146,31,178],\"angle\":0,\"xoffset\":0,\"yoffset\":0,\"size\":10,\"style\":\"esriSMSCircle\",\"outline\":{\"type\":\"esriSLS\",\"color\":[255,255,255,204],\"width\":1,\"style\":\"esriSLSSolid\"}},\"value\":\"Rio Cuarto\"},{\"description\":\"\",\"label\":\"Villa Maria\",\"symbol\":{\"type\":\"esriSMS\",\"color\":[255,222,62,178],\"angle\":0,\"xoffset\":0,\"yoffset\":0,\"size\":10,\"style\":\"esriSMSCircle\",\"outline\":{\"type\":\"esriSLS\",\"color\":[255,255,255,204],\"width\":1,\"style\":\"esriSLSSolid\"}},\"value\":\"Villa Maria\"}]},\"transparency\":0},\"featureReduction\":null,\"locationProvider\":{\"type\":\"cachedgeocode\",\"sourceCountry\":\"world\",\"targetSR\":102100,\"lookupFields\":[{\"lookupField\":\"SingleLine\",\"outField\":\"clientes_ciudad\"}],\"geocodeServiceUrl\":\"https://utility.arcgis.com/usrsvcs/appservices/L7zl5sI0W1hBHWRI/rest/services/World/GeocodeServer\"},\"minScale\":0,\"maxScale\":0,\"definitionExpression\":null,\"templates\":[{\"name\":\"New Feature\",\"description\":\"\",\"prototype\":{\"attributes\":{\"clientes_ciudad\":null,\"detalle_ventas_Total_20Ingresos\":null,\"detalle_ventas_Ingresos_20por_20D_C3_ADa\":null,\"clientes_Clientes_20por_20Ciudad\":null,\"ROW_ID\":null}}}],\"elevationInfo\":null,\"name\":\"ciudad\",\"type\":\"DataLayer\",\"queryParameters\":{\"tableId\":\"\"}},\"featureSet\":{\"features\":[{\"attributes\":{},\"geometry\":{\"x\":0,\"y\":0,\"type\":\"point\",\"spatialReference\":{\"latestWkid\":3857,\"wkid\":102100}}}]}}]}}],\"tables\":[],\"baseMap\":{\"baseMapLayers\":[{\"id\":\"VectorTile_1970\",\"opacity\":1,\"title\":\"Light Gray Base\",\"visibility\":true,\"layerType\":\"VectorTileLayer\",\"styleUrl\":\"https://cdn.arcgis.com/sharing/rest/content/items/291da5eab3a0412593b66d384379f89f/resources/styles/root.json\"},{\"id\":\"VectorTile_7117\",\"opacity\":1,\"title\":\"Light Gray Reference\",\"visibility\":true,\"layerType\":\"VectorTileLayer\",\"styleUrl\":\"https://cdn.arcgis.com/sharing/rest/content/items/1768e8369a214dfab4e2167d5c5f2454/resources/styles/root.json\",\"isReference\":true}],\"title\":\"Light Gray Canvas\"},\"version\":\"2.26\",\"authoringApp\":\"ArcGIS for Power BI\",\"bookmarks\":[],\"initialState\":{\"viewpoint\":{\"targetGeometry\":{\"spatialReference\":{\"latestWkid\":3857,\"wkid\":102100},\"xmin\":-7298477.166342684,\"ymin\":-3956313.698097196,\"xmax\":-6973772.670187342,\"ymax\":-3646285.1113726036}}}}},\"webmapExtensions\":{\"format\":2}},\"embedCheckPassed\":false}'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "mapTools": [
+        {
+          "properties": {
+            "basemaps": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "geometryCache": [
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"key\":\"cachedgeocode@@world\",\"compressionMethod\":\"pako\",\"data\":\"H4sIAAAAAAAAA23QTU/DMAwG4L9S5VyiOJ9Oz1y4cgGEOJguTNGyZUoLiE3976Rj24HVp8hyHr32kQ17GiOlx/ARStj1gXVHlmgMw/i0iSvWKTSuZd+nNwgJQkwtW4e8DWOJYWDda53PfUXy7uGedWwbdquYEx2IXQd/ZvWZdXcODIL2HLVq2UttKGudEIor74yoBdPU/gP7XFb5fVnTyqDkDu1FQ6Ot5dKAPmnqlisxN/0nlTEvihbqltx7dQnoQUtvOTjwMyn0LUlppGZdqI/LKevXGko7JfxcZ9gBCtQcLP61F+CeSspDs6fDsuuNsFxU9ro++ppeeqVnEd0t+RVTomZLZTmr0PVolhtEPJsITinHpbNymt6mX9dsJcQyAgAA\"}'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Total Ingresos por ciudad'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

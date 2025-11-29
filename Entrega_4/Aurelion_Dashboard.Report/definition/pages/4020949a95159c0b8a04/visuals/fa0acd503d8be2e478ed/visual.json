@@ -1,0 +1,56 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "fa0acd503d8be2e478ed",
+  "position": {
+    "x": 1022.4,
+    "y": 12,
+    "z": 3000,
+    "height": 160.79999999999998,
+    "width": 256.8,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "detalle_ventas"
+                    }
+                  },
+                  "Property": "Ingreso por Cliente"
+                }
+              },
+              "queryRef": "detalle_ventas.Ingreso por Cliente",
+              "nativeQueryRef": "Ingreso por Cliente"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "detalle_ventas"
+                  }
+                },
+                "Property": "Ingreso por Cliente"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

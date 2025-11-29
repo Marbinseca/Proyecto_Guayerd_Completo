@@ -1,0 +1,41 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "d7b48f20dd79e3ee0d3b",
+  "position": {
+    "x": 512.5,
+    "y": 12.5,
+    "z": 1000,
+    "height": 160.9375,
+    "width": 304.6875,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "clientes"
+                    }
+                  },
+                  "Property": "Top Ciudad"
+                }
+              },
+              "queryRef": "clientes.Top Ciudad",
+              "nativeQueryRef": "Top Ciudad"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

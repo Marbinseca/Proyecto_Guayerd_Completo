@@ -1,0 +1,53 @@
+table Calendario
+	lineageTag: e28089ed-497d-4ead-a0ea-d2a2c8cf1572
+
+	column Date
+		formatString: General Date
+		lineageTag: c9183854-3c83-4601-bcc3-d28235867ec5
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Date]
+
+		variation Variación
+			isDefault
+			relationship: 9a6ac607-ceab-4b20-9df4-1f6e65802ae8
+			defaultHierarchy: LocalDateTable_0f8894bc-9f45-47df-8d0b-bffc01a1142c.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+	column Año = YEAR(Calendario[Date])
+		formatString: 0
+		lineageTag: a47247de-420e-4c13-b45f-3e8251587d93
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column Mes = FORMAT(Calendario[Date], "MMMM")
+		lineageTag: e03c8455-5a7a-4fca-b0c4-2eb4ad19d5ee
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column AñoMes = FORMAT(Calendario[Date], "YYYY-MM")
+		lineageTag: 5471125a-7f70-410c-9f01-49096f78bfd4
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Día Semana' = FORMAT(Calendario[Date], "DDDD")
+		lineageTag: 69eb4b0b-6fce-45bb-be4b-12d5c1f216fe
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Calendario = calculated
+		mode: import
+		source =
+				
+				CALENDAR(
+				    DATE(2023,1,1),  -- Fecha inicio (ajusta según tus datos)
+				    TODAY()          -- Fecha fin
+				)
+
+	annotation PBI_Id = df0648a8929a4f248de7203d7e554ab7
+

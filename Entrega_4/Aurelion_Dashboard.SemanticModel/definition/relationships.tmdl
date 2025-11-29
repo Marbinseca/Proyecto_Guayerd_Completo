@@ -1,0 +1,32 @@
+relationship 7f9f5a09-375c-4f78-9560-372b3ba0ea80
+	joinOnDateBehavior: datePartOnly
+	fromColumn: clientes.fecha_alta
+	toColumn: LocalDateTable_ebcf3683-ad93-4814-be51-0ac28a79e539.Date
+
+relationship 4dac1a49-2044-448f-a2bd-84d23ac881b3
+	fromColumn: detalle_ventas.id_producto
+	toColumn: productos.id_producto
+
+	annotation PBI_IsFromSource = FS
+
+relationship 22036656-51d1-4e86-99a4-d055f8e47d0e
+	fromColumn: detalle_ventas.id_venta
+	toColumn: ventas.id_venta
+
+	annotation PBI_IsFromSource = FS
+
+relationship 126578ce-34b1-48cd-b769-18c830ea6094
+	fromColumn: ventas.id_cliente
+	toColumn: clientes.id_cliente
+
+	annotation PBI_IsFromSource = FS
+
+relationship 9a6ac607-ceab-4b20-9df4-1f6e65802ae8
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Calendario.Date
+	toColumn: LocalDateTable_0f8894bc-9f45-47df-8d0b-bffc01a1142c.Date
+
+relationship 009253ad-7bda-cd47-5434-ee2faa96b3eb
+	fromColumn: ventas.fecha
+	toColumn: Calendario.Date
+
