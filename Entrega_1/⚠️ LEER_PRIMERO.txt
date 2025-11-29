@@ -1,0 +1,141 @@
+╔════════════════════════════════════════════════════════════════════════╗
+║                                                                        ║
+║              ⚠️  ¡IMPORTANTE! - LEE ESTO ANTES DE CONTINUAR  ⚠️       ║
+║                                                                        ║
+╚════════════════════════════════════════════════════════════════════════╝
+
+
+👋 ¡Hola! Bienvenido al proyecto VISOR AURELION
+
+Antes de descargar o ejecutar cualquier archivo, es MUY IMPORTANTE que
+sigas estos pasos en orden:
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📋 PASO 1: DESCARGA TODO EL PROYECTO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+   1. Haz clic derecho sobre esta carpeta en Google Drive
+   2. Selecciona "Descargar"
+   3. Espera a que se descargue el archivo ZIP completo
+   4. Descomprime el archivo ZIP en tu computadora
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📖 PASO 2: LEE EL README (¡ESTE ES EL PASO MÁS IMPORTANTE!)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+   Una vez descargado y descomprimido el proyecto, DEBES leer el archivo:
+
+        📄 README.md
+
+   Puedes abrirlo con cualquier editor de texto o visualizador de Markdown.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+❓ ¿POR QUÉ DEBO LEER EL README?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+El README contiene información CRÍTICA que necesitas para que el proyecto
+funcione correctamente:
+
+   ✅ Cómo verificar si tienes Python instalado
+   ✅ Cómo instalar Python si no lo tienes
+   ✅ Instrucciones PASO A PASO para ejecutar el programa
+   ✅ Cómo usar la terminal o línea de comandos
+   ✅ Solución a los problemas más comunes
+   ✅ Guía completa de uso del visor
+   ✅ Explicación de cada archivo del proyecto
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+⚠️  ADVERTENCIAS IMPORTANTES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+   ❌ NO hagas doble clic en el archivo visor_aurelion.py
+      (No funcionará y se cerrará inmediatamente)
+
+   ❌ NO intentes ejecutar el programa sin leer el README
+      (Te encontrarás con errores que no sabrás resolver)
+
+   ❌ NO descargues solo algunos archivos
+      (Necesitas TODOS los archivos de la carpeta para que funcione)
+
+   ❌ NO ignores las instrucciones de instalación de Python
+      (El programa REQUIERE Python 3.7 o superior para funcionar)
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎯 RESUMEN RÁPIDO DE LO QUE DEBES HACER
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+   1️⃣  Descargar toda la carpeta desde Google Drive
+   2️⃣  Descomprimir el archivo ZIP
+   3️⃣  Abrir y LEER COMPLETO el archivo README.md
+   4️⃣  Verificar que tienes Python instalado (instrucciones en README)
+   5️⃣  Seguir las instrucciones del README paso a paso
+   6️⃣  Ejecutar el programa desde la terminal (como indica el README)
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📦 ARCHIVOS INCLUIDOS EN ESTE PROYECTO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+   📄 README.md              → Guía completa del proyecto (¡LÉELO!)
+   🐍 visor_aurelion.py      → Programa principal (ejecutar desde terminal)
+   📄 DOCUMENTACION.md       → Base de datos documentada (se visualiza con el visor)
+   📋 instrucciones.md       → Guía técnica de mejoras (opcional)
+   🖼️  diagrama.png           → Diagrama de flujo del programa (opcional)
+   ⚠️  LEER_PRIMERO.txt      → Este archivo que estás leyendo
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💡 CONSEJOS PARA PRINCIPIANTES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+   👉 Si es tu primera vez con Python, no te preocupes. El README tiene
+      instrucciones MUY DETALLADAS para principiantes absolutos.
+
+   👉 Tómate el tiempo de leer TODO el README. Te ahorrará HORAS de
+      frustración intentando hacer que funcione por ensayo y error.
+
+   👉 Si encuentras algún problema, revisa la sección "Solución de
+      Problemas Comunes" en el README. Los errores más frecuentes ya
+      están documentados con sus soluciones.
+
+   👉 El README está escrito en un lenguaje simple y claro. Si algo no
+      te queda claro, léelo de nuevo con calma.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+❓ ¿NECESITAS AYUDA?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+   Si después de leer el README sigues teniendo problemas:
+
+   📧 Contacta al desarrollador (información en el README)
+   🐛 Reporta el problema con detalles específicos
+   📸 Si es posible, envía capturas de pantalla del error
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🚀 ¿LISTO PARA EMPEZAR?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+   Perfecto. Ahora que sabes qué hacer:
+
+   1. Descarga toda la carpeta
+   2. Descomprime el ZIP
+   3. Abre el archivo README.md
+   4. Sigue las instrucciones
+
+   ¡Buena suerte y que disfrutes el proyecto! 🎉
+
+
+╔════════════════════════════════════════════════════════════════════════╗
+║                                                                        ║
+║           🔴 RECUERDA: EL README ES TU MEJOR AMIGO 🔴                 ║
+║                                                                        ║
+║        Sin él, estarás perdido. Con él, todo será muy fácil.           ║
+║                                                                        ║
+╚════════════════════════════════════════════════════════════════════════╝
