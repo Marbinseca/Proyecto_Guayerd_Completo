@@ -4,10 +4,10 @@
   "position": {
     "x": 276.5625,
     "y": 481.25,
-    "z": 5000,
+    "z": 4000,
     "height": 239.0625,
     "width": 579.6875,
-    "tabOrder": 5000
+    "tabOrder": 4000
   },
   "visual": {
     "visualType": "donutChart",

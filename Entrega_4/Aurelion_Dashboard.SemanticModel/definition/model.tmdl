@@ -13,7 +13,7 @@ queryGroup 'Errores en las consultas: 9/10/2025 11:21:45 a  m'
 
 annotation __PBI_TimeIntelligenceEnabled = 1
 
-annotation PBI_QueryOrder = ["clientes","detalle_ventas","productos","ventas"]
+annotation PBI_QueryOrder = ["clientes","detalle_ventas","productos","ventas","ciudades_url"]
 
 annotation PBI_ProTooling = ["DaxQueryView_Desktop","DevMode"]
 
@@ -26,6 +26,7 @@ ref table ventas
 ref table Calendario
 ref table LocalDateTable_0f8894bc-9f45-47df-8d0b-bffc01a1142c
 ref table 'Frecuencia Compras'
+ref table ciudades_url
 
 ref cultureInfo es-ES
 

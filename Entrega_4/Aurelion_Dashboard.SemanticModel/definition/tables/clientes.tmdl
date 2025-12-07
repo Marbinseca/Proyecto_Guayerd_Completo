@@ -18,12 +18,17 @@ table clientes
 			CiudadTop
 		lineageTag: 5a177733-7963-4531-b9ac-804c971a69e5
 
-	measure 'Distribución Top Ciudad' =
+	measure 'Distribución Top Ciudad Dinámica' = ```
 			
 			VAR TotalClientes = CALCULATE([Clientes por Ciudad], ALL(clientes))
-			VAR ClientesTop = 23  -- Rio Cuarto tiene 23 clientes
+			VAR MaxClientes = 
+			    MAXX(
+			        VALUES(clientes[ciudad]),
+			        [Clientes por Ciudad]
+			    )
 			RETURN
-			DIVIDE(ClientesTop, TotalClientes)
+			DIVIDE(MaxClientes, TotalClientes)
+			```
 		lineageTag: 093832d9-4eb4-478d-95ed-712bfae0892e
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}

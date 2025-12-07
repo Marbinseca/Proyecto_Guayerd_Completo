@@ -55,6 +55,17 @@
       }
     ]
   },
+  "publicCustomVisuals": [
+    "simpleImageEBC4593F96F1425FB3D84C5BF02B5075",
+    "image9381D9E0B8224040987A3963DA557E0D",
+    "imageDB603108E3FF4EBFB8047F5653368E8C",
+    "Timeline1447991079100",
+    "scvationDataSlicer277BCF8926A84B5CBA093282D62811B5",
+    "v27d59d9f_0c2b_4456_982c_d551f8a876be",
+    "Datepicker_1687358625",
+    "InforiverFilterF39DAE8D57A743EF89F5C3809DEE2B69",
+    "dateSlicer42980DDE81084DD78C41F87CD03E5C0C"
+  ],
   "resourcePackages": [
     {
       "name": "SharedResources",
@@ -69,6 +80,17 @@
           "name": "NewExecutive",
           "path": "BuiltInThemes/NewExecutive.json",
           "type": "CustomTheme"
+        }
+      ]
+    },
+    {
+      "name": "RegisteredResources",
+      "type": "RegisteredResources",
+      "items": [
+        {
+          "name": "aurelion41015385642816016.webp",
+          "path": "aurelion41015385642816016.webp",
+          "type": "Image"
         }
       ]
     }

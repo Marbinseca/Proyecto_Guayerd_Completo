@@ -23,10 +23,10 @@
                       "Entity": "clientes"
                     }
                   },
-                  "Property": "Distribución Top Ciudad"
+                  "Property": "Distribución Top Ciudad Dinámica"
                 }
               },
-              "queryRef": "clientes.Distribución Ciudad",
+              "queryRef": "clientes.Distribución Top Ciudad",
               "nativeQueryRef": "Distribución Top Ciudad",
               "format": "0 %;-0 %;0 %"
             }
@@ -43,7 +43,7 @@
                     "Entity": "clientes"
                   }
                 },
-                "Property": "Distribución Top Ciudad"
+                "Property": "Distribución Top Ciudad Dinámica"
               }
             },
             "direction": "Descending"

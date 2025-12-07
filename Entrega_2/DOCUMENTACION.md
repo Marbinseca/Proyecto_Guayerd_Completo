@@ -1,6 +1,6 @@
 <div style="background-color: #dbf5ffff;">
 
-# <center> BASE DE DATOS TIENDA AURELION </center>
+# `<center>` BASE DE DATOS TIENDA AURELION `</center>`
 
 ![Tienda Aurelion](https://www.leafio.ai/storage/common/attaches/00dae7ceacebaeca483ca84256ecb9d259cb5418.webp)
 
@@ -8,6 +8,7 @@
 La base de datos Aurelion está diseñada para gestionar la información de clientes, productos, ventas y detalles de ventas de manera eficiente. Especificamente esta base de datos gestiona un sistema comercial con 95 clientes de 6 ciudades, 100 productos en categorías de Alimentos y Limpieza, 120 transacciones de ventas registradas en 2024, y 343 líneas de detalle que capturan cantidades, precios e importes. Su estructura relacional permite análisis de clientes, productos, ventas temporales y métodos de pago para insights comerciales y machine learning.
 
 A continuación, se presenta una descripción detallada de su estructura y características.
+
 </div>
 
 ## 🏗️ ESTRUCTURA DE LA BASE DE DATOS
@@ -66,14 +67,14 @@ Clientes (1) ←---→ (N) Ventas (1) ←---→ (N) Detalles_Ventas (N) ←---�
 
 ### Métricas Cuantitativas
 
-| Métrica | Valor | Descripción |
-|---|---|---|
-| Total registros | 663 | Suma de todas las tablas |
-| Clientes | 95 | Base de clientes completa |
-| Productos | 100 | Catálogo completo |
-| Transacciones | 120 | Ventas realizadas |
-| Líneas de detalle | 343 | Items vendidos en total |
-| Promedio productos/venta | 2.86 | Densidad de compra |
+| Métrica                 | Valor | Descripción              |
+| ------------------------ | ----- | ------------------------- |
+| Total registros          | 663   | Suma de todas las tablas  |
+| Clientes                 | 95    | Base de clientes completa |
+| Productos                | 100   | Catálogo completo        |
+| Transacciones            | 120   | Ventas realizadas         |
+| Líneas de detalle       | 343   | Items vendidos en total   |
+| Promedio productos/venta | 2.86  | Densidad de compra        |
 
 ### Distribución Temporal
 
@@ -87,20 +88,21 @@ Clientes (1) ←---→ (N) Ventas (1) ←---→ (N) Detalles_Ventas (N) ←---�
 
 - **Ciudades o municipios (6 valores distintos)**:
 
-| Ciudad / Municipio | Ubicación (Departamento) | Notas de Ubicación |
-| :--- | :--- | :--- |
-| **Córdoba (Capital)** | Capital | Es la capital de la provincia y la ciudad más grande. Se ubica en el centro-norte de la provincia. |
-| **Villa Carlos Paz** | Punilla | Famosa ciudad turística en el Valle de Punilla, a orillas del Lago San Roque, al oeste de la capital. |
-| **Río Cuarto** | Río Cuarto | Es la segunda ciudad más grande de la provincia. Se ubica en el sur de Córdoba. |
-| **Villa María** | General San Martín | Importante ciudad ubicada en el centro-este de la provincia. |
-| **Alta Gracia** | Santa María | Ciudad con gran valor histórico y turístico, ubicada al suroeste de la capital, en el Valle de Paravachasca. |
-| **Mendiolaza** | Colón | Forma parte del Gran Córdoba, ubicada al norte de la ciudad capital. |
+| Ciudad / Municipio           | Ubicación (Departamento) | Notas de Ubicación                                                                                            |
+| :--------------------------- | :------------------------ | :------------------------------------------------------------------------------------------------------------- |
+| **Córdoba (Capital)** | Capital                   | Es la capital de la provincia y la ciudad más grande. Se ubica en el centro-norte de la provincia.            |
+| **Villa Carlos Paz**   | Punilla                   | Famosa ciudad turística en el Valle de Punilla, a orillas del Lago San Roque, al oeste de la capital.         |
+| **Río Cuarto**        | Río Cuarto               | Es la segunda ciudad más grande de la provincia. Se ubica en el sur de Córdoba.                              |
+| **Villa María**       | General San Martín       | Importante ciudad ubicada en el centro-este de la provincia.                                                   |
+| **Alta Gracia**        | Santa María              | Ciudad con gran valor histórico y turístico, ubicada al suroeste de la capital, en el Valle de Paravachasca. |
+| **Mendiolaza**         | Colón                    | Forma parte del Gran Córdoba, ubicada al norte de la ciudad capital.                                          |
 
 - **Categorías de Productos (2 valores)**:
+
   - Alimentos
   - Limpieza
-
 - **Medios de Pago (4 valores)**:
+
   - Tarjeta
   - Efectivo
   - Transferencia
@@ -174,32 +176,34 @@ Clientes (1) ←---→ (N) Ventas (1) ←---→ (N) Detalles_Ventas (N) ←---�
 
 - **métodos de análisis**: Estadística descriptiva, Correlaciones, Distribuciones y Outliers
 
-
-
 ## 📊 ESTADÍSTICAS DESCRIPTIVAS - HALLAZGOS PRINCIPALES
 
 ### **Clientes (100 registros)**
+
 - Distribución geográfica balanceada: 6 ciudades analizadas
 - Rio Cuarto: 23% de clientes (mayor concentración)
 - Período de altas: 2023-01-01 a 2023-04-10 (100 días)
 - Sin valores nulos en ninguna columna
 
 ### **Productos (100 registros)**
+
 - Categorías balanceadas: 50% Alimentos, 50% Limpieza
 - Rango de precios: $469 - $4,973
 - Precio promedio: $2,651
 - Desviación estándar: $1,416 (alta variabilidad)
 
 ### **Ventas (120 registros)**
+
 - Período analizado: Enero-Junio 2024
-- Medios de pago distribuidos: 
+- Medios de pago distribuidos:
   - Efectivo: 30%
-  - QR: 27% 
+  - QR: 27%
   - Tarjeta: 21%
   - Transferencia: 22%
 - 67 clientes únicos realizaron compras
 
 ### **Detalle Ventas (343 registros)**
+
 - Total ingresos: $2,651,417
 - Unidades vendidas: 857
 - Importe promedio por item: $7,731
@@ -210,25 +214,33 @@ Clientes (1) ←---→ (N) Ventas (1) ←---→ (N) Detalles_Ventas (N) ←---�
 ## 🔗 ANÁLISIS DE CORRELACIONES - RELACIONES CLAVE
 
 ### **Correlaciones Fuertes (|r| > 0.7)**
+
 🎯 **RELACIÓN PRINCIPAL IDENTIFICADA:**
+
 - `cantidad ↔ importe`: r = 0.999 (🔥 FUERTE POSITIVA)
   - Las ventas de mayor cantidad generan importes proporcionales
   - Relación casi perfectamente lineal
 
 ### **Correlaciones Moderadas (0.5 < |r| ≤ 0.7)**
+
 📈 **RELACIONES SIGNIFICATIVAS:**
+
 - `precio_unitario ↔ importe`: r = 0.683 (📈 MODERADA POSITIVA)
 - `cantidad ↔ precio_unitario`: r = -0.579 (📈 MODERADA NEGATIVA)
 
 ### **Patrones por Tabla de Origen**
+
 🔍 **CRUCE ENTRE TABLAS:**
-- **PRODUCTOS ↔ DETALLE_VENTAS**: 
+
+- **PRODUCTOS ↔ DETALLE_VENTAS**:
   - `precio_unitario ↔ importe` (r = 0.683)
 - **DETALLE_VENTAS ↔ DETALLE_VENTAS**:
   - `cantidad ↔ importe` (r = 0.999)
 
 ### **Insights Estratégicos de Correlaciones**
+
 🚀 **RECOMENDACIONES:**
+
 1. 📦 Enfocar en ventas por volumen (cantidad-importe correlacionadas)
 2. 💰 Estrategias de precios por categoría (precio_unitario-categoria relacionadas)
 3. 📅 Optimizar por patrones temporales (mes_num muestra correlaciones)
@@ -238,45 +250,56 @@ Clientes (1) ←---→ (N) Ventas (1) ←---→ (N) Detalles_Ventas (N) ←---�
 ## ⚠️ ANÁLISIS DE DISTRIBUCIONES Y OUTLIERS
 
 ### **Características de Distribuciones**
+
 📊 **FORMA DE LAS DISTRIBUCIONES:**
 
-**PRECIO_UNITARIO:** 
+**PRECIO_UNITARIO:**
+
 - Sesgada a la derecha (asimetría: 0.621)
 - Distribución leptocúrtica (más picuda que la normal)
 
 **CANTIDAD:**
-- Altamente sesgada a la derecha (asimetría: 1.842)  
+
+- Altamente sesgada a la derecha (asimetría: 1.842)
 - Distribución platicúrtica (más plana que la normal)
 
 **IMPORTE:**
+
 - Altamente sesgada a la derecha (asimetría: 2.117)
 - Distribución leptocúrtica
 
 ### **Detección de Outliers**
+
 ⚠️ **SITUACIÓN DE VALORES EXTREMOS:**
 
 **Método IQR:**
+
 - Precio Unitario: 5 outliers (5.0%)
-- Cantidad: 17 outliers (5.0%) 
+- Cantidad: 17 outliers (5.0%)
 - Importe: 17 outliers (5.0%)
 
 **Método Z-Score (umbral=3):**
+
 - Precio Unitario: 0 outliers (0.0%)
 - Cantidad: 2 outliers (0.6%)
 - Importe: 2 outliers (0.6%)
 
 ### **Valores Extremos Identificados**
+
 🎯 **TOP VALORES MÁS ALTOS:**
 
-**IMPORTE:** 
+**IMPORTE:**
+
 - Máximo: $93,800 (Desodorante Aerosol)
 - Top 5: [$93,800, $89,544, $85,720, $81,396, $77,560]
 
 **CANTIDAD:**
+
 - Máximo: 20 unidades
 - Transacciones de alto volumen identificadas
 
 **PRECIO_UNITARIO:**
+
 - Máximo: $4,973
 - Productos premium identificados
 
@@ -285,19 +308,25 @@ Clientes (1) ←---→ (N) Ventas (1) ←---→ (N) Detalles_Ventas (N) ←---�
 ## 📋 RECOMENDACIONES ESTRATÉGICAS GENERALES
 
 ### **1. Gestión de Productos**
+
 ✅ **ACCIONES PRIORITARIAS:**
+
 - Enfocar en productos de alto margen (Pareto: 50 productos generan 80% de ingresos)
 - Revisar estrategia de precios para productos premium
 - Desarrollar bundles para aumentar cantidad promedio por venta
 
 ### **2. Optimización Comercial**
+
 🎯 **ESTRATEGIAS:**
+
 - Capitalizar relación cantidad-importe con descuentos por volumen
 - Segmentar clientes por patrones de compra identificados
 - Optimizar inventario según estacionalidad detectada
 
 ### **3. Calidad de Datos**
+
 🔧 **MEJORAS:**
+
 - Los outliers detectados representan transacciones reales (no errores)
 - Mantener monitoreo de valores extremos en cantidades
 - Considerar transformaciones para análisis de datos sesgados
@@ -307,12 +336,14 @@ Clientes (1) ←---→ (N) Ventas (1) ←---→ (N) Detalles_Ventas (N) ←---�
 ## 📈 MÉTRICAS DE CALIDAD DEL ANÁLISIS
 
 ✅ **COMPLETITUD:**
+
 - 100% de registros analizados
 - 0% de valores nulos críticos
 - 12 variables originales evaluadas
 - 3 métodos estadísticos aplicados
 
 📊 **CONFIANZA:**
+
 - Correlaciones validadas con múltiples métodos
 - Outliers confirmados con diferentes técnicas
 - Distribuciones analizadas con pruebas de normalidad
@@ -323,7 +354,7 @@ Clientes (1) ←---→ (N) Ventas (1) ←---→ (N) Detalles_Ventas (N) ←---�
 
 Los datos presentan alta calidad con relaciones comerciales claramente identificables. La fuerte correlación cantidad-importe sugiere oportunidades de crecimiento mediante estrategias de volumen, mientras que la distribución sesgada indica la necesidad de análisis segmentado para diferentes tipos de productos y clientes.
 
-**📅 Fecha de Análisis:** Septiembre 2025  
+**📅 Fecha de Análisis:** Septiembre 2025
 **🔄 Próxima Revisión:** Recomendado realizar este análisis trimestralmente
 
 ---
@@ -331,12 +362,14 @@ Los datos presentan alta calidad con relaciones comerciales claramente identific
 ## 📊 RESUMEN TÉCNICO ADICIONAL
 
 ### **Variables Analizadas por Tabla**
+
 - **CLIENTES**: id_cliente, ciudad, fecha_alta
 - **PRODUCTOS**: id_producto, categoria, precio_unitario
 - **VENTAS**: id_venta, fecha, medio_pago
 - **DETALLE_VENTAS**: cantidad, importe
 
 ### **Métodos Estadísticos Aplicados**
+
 1. **Estadística Descriptiva**: Medidas de tendencia central y dispersión
 2. **Análisis de Correlaciones**: Pearson, matrices de correlación
 3. **Detección de Outliers**: IQR, Z-score, percentiles
@@ -344,11 +377,11 @@ Los datos presentan alta calidad con relaciones comerciales claramente identific
 
 ### **Hallazgos Clave por Variable**
 
-| Variable | Distribución | Outliers | Observaciones |
-|----------|--------------|----------|---------------|
-| Precio Unitario | Sesgada derecha | 5% | Alta variabilidad entre productos |
-| Cantidad | Muy sesgada derecha | 5% | Pocas transacciones de alto volumen |
-| Importe | Muy sesgada derecha | 5% | Pocas ventas de alto valor |
+| Variable        | Distribución       | Outliers | Observaciones                       |
+| --------------- | ------------------- | -------- | ----------------------------------- |
+| Precio Unitario | Sesgada derecha     | 5%       | Alta variabilidad entre productos   |
+| Cantidad        | Muy sesgada derecha | 5%       | Pocas transacciones de alto volumen |
+| Importe         | Muy sesgada derecha | 5%       | Pocas ventas de alto valor          |
 
 **📋 Nota:** Este resumen ejecutivo contiene los hallazgos más relevantes para la toma de decisiones estratégicas. Para análisis técnicos detallados, consultar los notebooks completos.
 

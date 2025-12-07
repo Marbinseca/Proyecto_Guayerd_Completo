@@ -30,3 +30,7 @@ relationship 009253ad-7bda-cd47-5434-ee2faa96b3eb
 	fromColumn: ventas.fecha
 	toColumn: Calendario.Date
 
+relationship 2f20b04d-4a8e-6f34-31e1-9aa9166ccfef
+	fromColumn: clientes.ciudad
+	toColumn: ciudades_url.ciudad
+
