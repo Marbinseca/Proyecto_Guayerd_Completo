@@ -1,8 +1,0 @@
-{
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.0.0/schema.json",
-  "name": "79b7817817e71ed9a89b",
-  "displayName": "Análisis Temporal Ventas-Ingresos",
-  "displayOption": "FitToPage",
-  "height": 720,
-  "width": 1280
-}
